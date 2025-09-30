@@ -1,0 +1,31 @@
+30			
+Sueño con Serpientes 4 20 85
+Imagine 3 05 98
+Yesterday 2 10 95
+Hotel California 6 30 99
+Highway to Hell 3 28 80
+Smells Like Teen Spirit	5 01 92
+Billie Jean	4 54 90
+Hey Jude 7 11 97
+Stairway to Heaven 8 02 100
+Thunderstruck 4 52 75
+Wonderwall 4 19 65
+Livin on a Prayer  4 09 70
+Sweet Child O Mine 5 56 88
+Bohemian Rhapsody 6 07 99
+The Sound of Silence 3 07 82
+Californication	5 29 78
+Despacito 3 47 55
+Gasolina 3 28 45
+Un Mundo Ideal 2 40	60
+El Cantante	10 04 85
+La Muralla 4 48 68
+Te Aviso Te Anuncio	3 39 72
+Razón de Vivir 4 01 58
+Canción para mi Muerte 3 35	93
+Nada Personal 4 52 87
+Cuando pase el temblor 3 40 84
+Lamento Boliviano 3 43 79
+Persiana Americana 4 55	80
+Dar es dar 3 39	50
+You suffer 0 1 1
